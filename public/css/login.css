@@ -1,0 +1,99 @@
+/* Fondo */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8d8e6;
+    background-image: url("/images/fondo.jpg"); /* la imagen del fondo */
+    background-size: contain;
+    background-repeat: repeat;
+}
+
+/* Centrado */
+.container {
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Caja del login */
+.login-box {
+    background: #e2edff;
+    width: 330px;
+    padding: 30px 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Títulos */
+.login-box h2 {
+    margin: 0;
+    font-size: 22px;
+    color: #333;
+}
+
+.subtitulo {
+    margin-top: 5px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 2px solid #aac6ff;
+    margin-bottom: 15px;
+    font-size: 14px;
+    outline: none;
+}
+
+/* Botón */
+.btn-login {
+    width: 100%;
+    background: #0d6efd;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.btn-login:hover {
+    background: #055cd6;
+}
+
+/* Continúa con */
+.continuar {
+    font-size: 14px;
+    color: #444;
+    margin-top: 15px;
+}
+
+/* Icono Google */
+.google img {
+    width: 42px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+/* Registro */
+.registro {
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.registro a {
+    color: #0056d6;
+    text-decoration: none;
+}
+
+.registro a:hover {
+    text-decoration: underline;
+}
